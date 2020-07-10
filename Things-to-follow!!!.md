@@ -32,7 +32,7 @@ eg. git checkout -b hotfix/sign_up_page_missing
 
 ### Release Version
 
-> year.release_version.minor-fix
+> year.release-version.minor-fix
 
 eg. 2020 first release will look like this
 
