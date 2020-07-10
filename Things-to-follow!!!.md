@@ -1,4 +1,4 @@
-## ## Front-End Technology
+## Front-End Technology
 
 1.  HTML5 & CSS3
 2.  CSS Modules & SASS
